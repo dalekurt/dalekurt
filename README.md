@@ -2,7 +2,7 @@
 > Engineer, Homelab Tinkerer
 
 
-My name is Dale-Kurt, I am a Staff Infrastructure Engineer [Typeface](https://www.typeface.ai)) with more than 15 years of Cloud Infrastructure, Workflow Automation and Linux System Administration. 
+My name is Dale-Kurt, I am a Staff Infrastructure Engineer [Typeface](https://www.typeface.ai) with more than 15 years of Cloud Infrastructure, Workflow Automation and Linux System Administration. 
 
 As an advocate for DevOps principles, I've been fortunate enough to be mentored and guided by other engineers. During my career I've been able to work in different industries architecting, implementing performant scalablable cloud infrastructure solutions. 
 
